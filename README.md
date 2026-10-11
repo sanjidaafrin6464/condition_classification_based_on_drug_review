@@ -4,7 +4,7 @@ Predicting the medical condition a patient is writing about from their free-text
 
 > CSE440 (Natural Language Processing) Lab Project, BRAC University
 
-**[Notebook](ULTIMATE_FINAL_440_PROJECT.ipynb)**
+**[Notebook](FINAL_cse440_lab_project_g4_mayesha.ipynb)**
 
 ---
 
@@ -115,7 +115,7 @@ pip install nltk scikit-learn gensim tensorflow torch transformers datasets matp
 
 ```
 .
-├── FINAL_440_PROJECT.ipynb 
+├── FINAL_cse440_lab_project_g4_mayesha.ipynb
 └── README.md
 ```
 
