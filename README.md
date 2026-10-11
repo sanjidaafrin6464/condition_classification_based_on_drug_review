@@ -18,7 +18,7 @@ Predicting the medical condition a patient is writing about from their free-text
 
 ## Dataset
 
-[Drug Review Dataset (Drugs.com)](https://archive.ics.uci.edu/dataset/462/drug+review+dataset+drugs+com) from the UCI Machine Learning Repository. Only the `drugName`, `condition`, and `review` columns are used.
+[UCI ML Drug Review Dataset](https://www.kaggle.com/datasets/jessicali9530/kuc-hackathon-winter-2018) on Kaggle: over 200,000 patient reviews originally collected from Drugs.com and released through the UCI Machine Learning Repository. This project uses a file of about 53K reviews from it, and only the `drugName`, `condition`, and `review` columns.
 
 The raw data contains 708 distinct conditions with a long tail. To get a well-posed classification problem, conditions with fewer than 1,000 reviews were grouped into "Other" and then dropped, leaving 10 classes:
 
@@ -30,7 +30,7 @@ The raw data contains 708 distinct conditions with a long tail. To get a well-po
 | Anxiety | 1,908 | Obesity | 1,189 |
 | Acne | 1,846 | ADHD | 1,126 |
 
-After removing duplicates, nulls, and empty reviews, **24,768 reviews** remain. The split is stratified: **64% train (15,851) / 16% validation (3,963) / 20% test (4,954)**.
+After removing duplicates, nulls, and empty reviews, **24,768 reviews** remain (about 46% of the ~53K-review file). The split is stratified: **64% train (15,851) / 16% validation (3,963) / 20% test (4,954)**.
 
 > Note: some condition labels in the raw data are truncated (e.g. `Bipolar Disorde`). They are kept as-is in the notebook output.
 
@@ -100,7 +100,7 @@ Test-set performance (4,954 reviews):
 
 The notebook was developed on **Google Colab** (GPU runtime recommended for BERT).
 
-1. Download the dataset and save it as `project.csv`.
+1. Download the [dataset from Kaggle](https://www.kaggle.com/datasets/jessicali9530/kuc-hackathon-winter-2018) and save the file you are using as `project.csv`.
 2. Open `ULTIMATE_FINAL_440_PROJECT.ipynb` in Colab.
 3. Run the install cell, then upload `project.csv` when prompted.
 4. Run the notebook top to bottom. BERT checkpoints and tuning results are saved to Google Drive (`MyDrive/bert_tuning`), so interrupted runs resume automatically.
@@ -123,10 +123,10 @@ pip install nltk scikit-learn gensim tensorflow torch transformers datasets matp
 
 CSE440 Group 4
 
-- Sanjida Afrin Mithila
-- Mayesha Shayera Hasan
+- Sanjida Afrin Mithila: [GitHub](YOUR_GITHUB_LINK)
+- _Add teammates here_
 
 ## Acknowledgements
 
-- Dataset: Gräßer, Kallumadi, Malberg, Zaunseder. *Aspect-Based Sentiment Analysis of Drug Reviews Applying Cross-Domain and Cross-Data Learning* (2018), via the UCI ML Repository.
+- Dataset: Gräßer, Kallumadi, Malberg, Zaunseder. *Aspect-Based Sentiment Analysis of Drug Reviews Applying Cross-Domain and Cross-Data Learning* (2018), via the UCI ML Repository and the [Kaggle upload](https://www.kaggle.com/datasets/jessicali9530/kuc-hackathon-winter-2018).
 - Pretrained model: [`bert-base-uncased`](https://huggingface.co/bert-base-uncased) by Google, hosted on Hugging Face.
