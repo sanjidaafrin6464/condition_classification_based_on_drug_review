@@ -4,7 +4,7 @@ Predicting the medical condition a patient is writing about from their free-text
 
 > CSE440 (Natural Language Processing) Lab Project, BRAC University
 
-**[Live demo](YOUR_DEMO_LINK)** | **[Notebook](ULTIMATE_FINAL_440_PROJECT.ipynb)**
+**[Notebook](ULTIMATE_FINAL_440_PROJECT.ipynb)**
 
 ---
 
