@@ -115,7 +115,7 @@ pip install nltk scikit-learn gensim tensorflow torch transformers datasets matp
 
 ```
 .
-├── ULTIMATE_FINAL_440_PROJECT.ipynb   # Full pipeline: preprocessing, training, evaluation
+├── FINAL_440_PROJECT.ipynb 
 └── README.md
 ```
 
@@ -123,8 +123,8 @@ pip install nltk scikit-learn gensim tensorflow torch transformers datasets matp
 
 CSE440 Group 4
 
-- Sanjida Afrin Mithila: [GitHub](YOUR_GITHUB_LINK)
-- _Add teammates here_
+- Sanjida Afrin Mithila
+- Mayesha Shayera Hasan
 
 ## Acknowledgements
 
